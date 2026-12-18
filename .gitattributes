@@ -1,0 +1,15 @@
+# Gli script devono avere fine riga Unix anche su Windows
+*.sh text eol=lf
+
+# File binari: git non prova a unirli o a cambiare i fine riga
+*.fbx binary
+*.obj binary
+*.3ds binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.mov binary
+*.wav binary
+*.mp3 binary
+*.zip binary
