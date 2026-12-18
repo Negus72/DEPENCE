@@ -32,9 +32,5 @@ Tienilo aggiornato: è la "memoria condivisa" del progetto.
 ## Stato attuale
 - **Ultimo aggiornamento:** 2026-12-18 (06566-01)
 - **Fatto:** creato il repository con sincronizzazione automatica e comandi /stato e /sync.
-  Portale PAD 11: ai 3 archi-tubo (Estrusione_su_percorso_..._Luci, _2, _3) assegnati i
-  materiali LED_Arco_Piccolo/Medio/Grande e una UV map unica `UV_LED_SX_DX`
-  (U 0→1 lungo l'arco da sinistra -X a destra +X, V attorno al tubo) per DMX Matrix
-  in Depence R4. Copie: `Portale_PAD11_UV_LED.blend`, backup in `backup/`.
 - **In corso:** —
 - **Prossimi passi:** completare la sezione "Obiettivo del progetto".
